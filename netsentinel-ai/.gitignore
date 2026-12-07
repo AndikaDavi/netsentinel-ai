@@ -1,0 +1,19 @@
+
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.DS_Store
+
+# Ignore downloaded datasets
+data/raw/*
+data/processed/*
+data/synthetic/*
+
+# Keep folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/synthetic/.gitkeep
+
+# Keep source and documentation
