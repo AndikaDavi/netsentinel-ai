@@ -1,0 +1,33 @@
+
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Downloaded datasets
+data/raw/*
+data/processed/*
+
+# Synthetic datasets are safe to version
+# Keep folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/synthetic/.gitkeep
+
+# Generated reports
+# Keep reports folder structure
+reports/*
+!reports/.gitkeep
+
+# IDE
+.vscode/
